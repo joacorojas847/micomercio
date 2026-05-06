@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lacoste | Tienda Oficial</title>
+    <style>
+        :root {
+            --lacoste-green: #004526;
+            --lacoste-white: #ffffff;
+            --lacoste-grey: #f4f4f4;
+            --text-dark: #222222;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: var(--text-dark);
+            background-color: var(--lacoste-white);
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid #e0e0e0;
+            position: sticky;
+            top: 0;
+            background: #fff;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--lacoste-green);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin: 0 15px;
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        /* Hero */
+        .hero {
+            height: 70vh;
+            background-color: var(--lacoste-grey);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-image: url('https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=1974&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-banner {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 35px;
+            background: var(--lacoste-green);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        /* Grid de Productos */
+        .container {
+            padding: 60px 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            text-align: center;
+            padding-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            background-color: var(--lacoste-grey);
+        }
+
+        .product-card h3 {
+            margin: 15px 0 5px;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        .product-card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: #fff;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .footer-nav {
+            margin-bottom: 20px;
+        }
+
+        .footer-nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">LACOSTE</div>
+        <nav>
+            <a href="#">Hombre</a>
+            <a href="#">Mujer</a>
+            <a href="#">Niños</a>
+            <a href="#">Polo</a>
+        </nav>
+        <div class="nav-utils">
+            <span style="cursor:pointer">BUSCAR</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-banner">
+                <h1>EL COCODRILO NO SE DETIENE</h1>
+                <p>Nueva Colección 2024</p>
+                <a href="#" class="btn">Descubrir</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 style="text-align:center; margin-bottom: 40px; text-transform: uppercase;">Nuestros Favoritos</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=500&auto=format&fit=crop" alt="Polo">
+                    <h3>Polo Original L.12.12</h3>
+                    <p>Disponible en 20 colores</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1614676471928-2ed0ad1061a4?q=80&w=500&auto=format&fit=crop" alt="Sneakers">
+                    <h3>Sneakers Carnaby Evo</h3>
+                    <p>Cuero Premium</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=500&auto=format&fit=crop" alt="Chaqueta">
+                    <h3>Chaqueta de Deporte</h3>
+                    <p>Colección Core</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-nav">
+            <a href="#">Servicio al Cliente</a>
+            <a href="#">Envíos</a>
+            <a href="#">Devoluciones</a>
+            <a href="#">Guía de Tallas</a>
+        </div>
+        <p style="font-size: 11px; color: #777;">&copy; 2024 Lacoste. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
+"""
+
+# Guardar el archivo
+with open('home.hbs', 'w', encoding='utf-8') as f:
+    f.write(hbs_content)
+
+print("Archivo home.hbs generado con éxito.")
